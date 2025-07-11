@@ -4,7 +4,7 @@ import reactLogo from './assets/react.svg'
 
 
 import './App.css'
-import CustomEditor from "./pages/CustomEditor"
+// import CustomEditor from "./pages/CustomEditor.jsxll"
 import WebBuilder from "./pages/WebBuilder"
 import CraftBuilder from "./pages/CraftBuilder"
 

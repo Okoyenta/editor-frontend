@@ -1,0 +1,8 @@
+{
+  "/_app": "pages/_app.js",
+  "/_error": "pages/_error.js",
+  "/CraftBuilder": "pages/CraftBuilder.js",
+  "/PageBuilder": "pages/PageBuilder.js",
+  "/WebBuilder": "pages/WebBuilder.js",
+  "/_document": "pages/_document.js"
+}

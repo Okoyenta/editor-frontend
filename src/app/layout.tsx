@@ -4,7 +4,11 @@ export const metadata = {
   description: 'My App is a...',
 }
 
-export default function RootLayout({ children }) {
+export default function RootLayout({
+  children,
+}: {
+  children: React.ReactNode
+}) {
     return (
         <html lang="en">
             <head>
@@ -14,5 +18,5 @@ export default function RootLayout({ children }) {
                 <div id="root">{children}</div>
             </body>
         </html>
-    )
+    );
 }
