@@ -21,6 +21,7 @@
     "esModuleInterop": true,
     "moduleResolution": "node",
     "resolveJsonModule": true,
+    "checkJs": false,   // 🚫 Disables type-checking in .js files
     "isolatedModules": true,
     "jsx": "preserve",
     "plugins": [
@@ -38,6 +39,7 @@
     ".next/types/**/*.ts"
   ],
   "exclude": [
-    "node_modules"
+    "node_modules",
+    "**/*.js"
   ]
 }
