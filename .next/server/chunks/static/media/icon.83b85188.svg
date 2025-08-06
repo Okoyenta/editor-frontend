@@ -1,0 +1,11 @@
+  import { fillMetadataSegment } from 'next/dist/lib/metadata/get-metadata-route'
+
+  export default async (props) => {
+    const imageData = {"type":"image/svg+xml","sizes":"any"}
+    const imageUrl = fillMetadataSegment(".", await props.params, "icon.svg")
+
+    return [{
+      ...imageData,
+      url: imageUrl + "?b81e9b0882317145",
+    }]
+  }
